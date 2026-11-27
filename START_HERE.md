@@ -18,7 +18,7 @@ experiment.
 
 ## Build and run
 - `make`: runs `make.bat` (works, 2026-11-22). It assembles `build\doomfire.bin` and copies it to
-  `..\..\Arculator\hostfs\doomfire,ff8` (the D:\archie junction into D:\tools\archie).
+  `..\..\Arculator\hostfs\Builds\doomfire,ff8` (the D:\archie junction into D:\tools\archie).
 - `make help` lists targets.
 - Tools: only the bundled `bin\vasmarm_std_win32.exe`.
 - Run: in Arculator 2.0, run `doomfire` from the HostFS filer.
